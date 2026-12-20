@@ -355,6 +355,12 @@ func newFilters(
 		ipfilter.NewAbuseCH([]string{
 			"https://feodotracker.abuse.ch/downloads/ipblocklist.txt",
 		}, logger, ipIncludeList, ipExcludeList),
+		ipfilter.NewEmergingThreats([]string{
+			"https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
+		}, logger, ipIncludeList, ipExcludeList),
+		ipfilter.NewCINSArmy([]string{
+			"https://cinsscore.com/list/ci-badguys.txt",
+		}, logger, ipIncludeList, ipExcludeList),
 		ipfilter.NewNetAPI([]string{
 			"https://netapi.com/api2/netapi-compromised-ips.txt",
 		}, logger, ipIncludeList, ipExcludeList),

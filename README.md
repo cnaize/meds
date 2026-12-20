@@ -168,7 +168,7 @@ Usage of meds:
   Uses token bucket algorithm to limit burst and sustained traffic per source IP, protecting the system against high-frequency floods (SYN, DNS, ICMP, or generic packet floods).
 
 - **Blocklist-based filtering**  
-  - IP blocklists: [FireHOL](https://iplists.firehol.org/), [Spamhaus DROP](https://www.spamhaus.org/drop/), [Abuse.ch](https://abuse.ch/), [NetAPI](https://netapi.com/compromised-ips/)
+  - IP blocklists: [FireHOL](https://iplists.firehol.org/), [Spamhaus DROP](https://www.spamhaus.org/drop/), [Abuse.ch](https://abuse.ch/), [Emerging Threats](https://rules.emergingthreats.net/), [CINS Army](https://cinsscore.com/), [NetAPI](https://netapi.com/compromised-ips/)
     - [Optional] [AbuseIPDB](https://www.abuseipdb.com/) with the ability to send reports
   - ASN blocklists: [Spamhaus ASN DROP](https://www.spamhaus.org/drop/asndrop.json) using [IPLocate.io](https://iplocate.io/) for IP-to-ASN mapping
   - Domain blocklists: [StevenBlack hosts](https://github.com/StevenBlack/hosts/), [SomeoneWhoCares hosts](https://someonewhocares.org/hosts/)
