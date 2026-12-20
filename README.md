@@ -1,8 +1,8 @@
-![Go Version](https://img.shields.io/badge/go-1.26+-00ADD8?logo=go)
+![Go Version](https://img.shields.io/badge/go-1.27+-00ADD8?logo=go)
 [![Go Reference](https://pkg.go.dev/badge/github.com/cnaize/meds.svg)](https://pkg.go.dev/github.com/cnaize/meds)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-linux-blue)
-![Version](https://img.shields.io/badge/version-v1.4.2-blue)
+![Version](https://img.shields.io/badge/version-v1.5.0-blue)
 ![Status](https://img.shields.io/badge/status-stable-success)
 
 ---

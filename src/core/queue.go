@@ -101,6 +101,8 @@ func (q *Queue) Run(ctx context.Context) error {
 
 func (q *Queue) Update(ctx context.Context, timeout, interval time.Duration) {
 	ticker := time.NewTicker(interval)
+	defer ticker.Stop()
+
 	for {
 		q.logger.Raw().Info().Msg("Updating queue...")
 
