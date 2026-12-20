@@ -355,6 +355,9 @@ func newFilters(
 		ipfilter.NewAbuseCH([]string{
 			"https://feodotracker.abuse.ch/downloads/ipblocklist.txt",
 		}, logger, ipIncludeList, ipExcludeList),
+		ipfilter.NewNetAPI([]string{
+			"https://netapi.com/api2/netapi-compromised-ips.txt",
+		}, logger, ipIncludeList, ipExcludeList),
 		// geo filters
 		geofilter.NewIPLocate([]string{
 			"https://github.com/iplocate/ip-address-databases/raw/refs/heads/main/ip-to-asn/ip-to-asn.csv.zip",
